@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Vaidehi</h1>
+<h1 align="center">Hi there, I'm Vaidehi 👋</h1>
 <h3 align="center">🎓 DA-IICT '23 • 💻 Software Developer</h3>
 
 <h3 align="left">Connect with me:</h3>
